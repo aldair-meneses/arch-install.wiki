@@ -6,7 +6,7 @@ To set this layout in another Desktop Environment, I recommend using the Desktop
 ## Xorg Keyboard configuration
 
 To set the ABNT keyboard layout, create a new file in `/etc/X11/00-keyboard-conf`
-and insert the lines below in the file created. 
+and insert the lines below in it. 
 ```sh
 Section "InputClass"
         Identifier "system-keyboard"
